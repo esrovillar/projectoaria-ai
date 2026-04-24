@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Entorno virtual (este repo vive dentro de la carpeta del venv)
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+.env
+
+# Otro venv anidado (por si se crea uno dentro del proyecto)
+venv/
+.env.*
+!.env.example
